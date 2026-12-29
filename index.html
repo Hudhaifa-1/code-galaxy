@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Galaxy</title>
+<meta name="description" content="Every project you have made, drawn as a galaxy you can fly through.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060714'/%3E%3Cpath d='M16 16c2-5 9-4 9 1s-7 9-13 6S5 10 13 6' fill='none' stroke='%23ffc27a' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="gl"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header id="top">
+  <div id="brand">Code Galaxy</div>
+  <div id="totals"></div>
+  <div id="langs" role="group" aria-label="Show one language"></div>
+</header>
+
+<div id="find"><input id="q" type="search" placeholder="Find a project" aria-label="Find a project" autocomplete="off" spellcheck="false"><div id="hits" hidden></div></div>
+
+<aside id="card" hidden>
+  <button id="card-close" aria-label="Close">&times;</button>
+  <h2 id="c-name"></h2>
+  <p id="c-when"></p>
+  <p id="c-line"></p>
+  <div id="c-bar"></div>
+  <div id="c-langs"></div>
+  <dl id="c-stats"></dl>
+  <p id="c-tech"></p>
+  <div id="c-files"></div>
+  <a id="c-open" target="_blank" rel="noopener">Open the folder</a>
+</aside>
+
+<div id="caption" role="status"><p class="when"></p><h1></h1><p class="text"></p></div>
+<div id="tip" hidden></div>
+
+<footer id="bottom">
+  <div id="controls"><button id="play" class="main">Start the journey</button><button id="home">See everything</button><div id="save"><button id="save-open" aria-expanded="false">Save a picture</button><div id="save-menu" hidden><button data-kind="desktop">Desktop wallpaper</button><button data-kind="phone">Phone wallpaper</button><button data-kind="card">Card to share</button></div></div><span id="hint">Drag to turn, scroll to zoom, click a star</span></div>
+  <div id="years"><canvas id="chart"></canvas><div id="dots"></div><div id="head"></div></div>
+</footer>
+
+<section id="intro">
+  <h1 id="intro-title">Code Galaxy</h1>
+  <p id="intro-text"></p>
+  <div><button id="go" class="main">Start the journey</button><button id="explore">Explore on my own</button></div>
+  <a id="make" href="https://github.com/Hudhaifa-1/code-galaxy" hidden>This is a demo with invented projects. Make your own</a>
+</section>
+
+<script src="demo/galaxy-data.js"></script>
+<script src="src/gl.js"></script>
+<script src="src/space.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

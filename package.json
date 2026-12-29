@@ -1,0 +1,37 @@
+{
+  "name": "code-galaxy",
+  "version": "1.0.0",
+  "description": "See every project you have made as one galaxy you can fly through.",
+  "license": "MIT",
+  "bin": {
+    "code-galaxy": "scan.js"
+  },
+  "scripts": {
+    "test": "node --test test/scan.test.js",
+    "demo": "node demo/make.js"
+  },
+  "files": [
+    "scan.js",
+    "index.html",
+    "style.css",
+    "src",
+    "demo/galaxy-data.js",
+    "docs/thumbnail.jpg"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "visualization",
+    "webgl",
+    "git",
+    "portfolio",
+    "live-wallpaper",
+    "galaxy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hudhaifa-1/code-galaxy.git"
+  },
+  "homepage": "https://hudhaifa-1.github.io/code-galaxy/"
+}

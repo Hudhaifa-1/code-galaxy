@@ -1,0 +1,5 @@
+my-galaxy/
+settings.json
+scan.log
+*.tmp
+node_modules/
