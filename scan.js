@@ -205,7 +205,8 @@ if (!AUTO) {
   const maybe = Object.entries(often).filter(([, o]) => !/\[bot\]/.test(o.name) && o.in.size > 2).sort((a, b) => b[1].n - a[1].n).slice(0, 3);   // only shown here, in your terminal
   if (maybe.length) console.log(`  Is this you too? If so, add it with --me\n${maybe.map(([m, o]) => `    ${m}  (${o.name}, ${num(o.n)} commits in ${o.in.size} projects)`).join('\n')}`);
   if (sum((p) => p.commits) && !sum((p) => p.mine)) console.log('  None of the commits look like yours. Tell me your address with --me you@example.com');
-  console.log(`\n  Your galaxy:     ${path.join(OUT, 'galaxy.html')}\n  Live wallpaper:  ${path.join(OUT, 'wallpaper.html')}\n`);
+  const [file, how] = { win32: ['lively-wallpaper.zip', 'Drag this file into the free app Lively Wallpaper.'], darwin: ['wallpaper.html', 'Open this file with the app Plash.'] }[process.platform] || ['wallpaper.html', 'For any live wallpaper app that can show a web page.'];
+  console.log(`\n  Your galaxy:     ${path.join(OUT, 'galaxy.html')}\n  Live wallpaper:  ${path.join(OUT, file)}\n                   ${how}\n`);
 }
 log(`${projects.length} projects, ${sum((p) => p.lines)} lines${skipped ? `, ${skipped} could not be read` : ''}`);
 if (opt.daily) daily(true);

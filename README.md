@@ -34,7 +34,18 @@ Drag to turn, scroll to zoom and click a sun to see what is in it. Click a langu
 
 ![One project up close](docs/step-3.jpg)
 
-Your galaxy is saved in the `my-galaxy` folder in your home folder. `galaxy.html` is one file that works offline, so you can move it or send it to someone.
+### Where your files are
+
+Everything is saved on your computer, in a folder called `my-galaxy` inside your user folder. The terminal shows the full path when it is done.
+
+- **Windows:** `C:\Users\you\my-galaxy`. To open it, paste `%USERPROFILE%\my-galaxy` into the address bar of File Explorer.
+- **Mac and Linux:** `~/my-galaxy`
+
+| File | What it is for |
+|---|---|
+| `galaxy.html` | Your galaxy. One file that works offline, so you can move it or send it to someone |
+| `lively-wallpaper.zip` | The live wallpaper for Windows |
+| `wallpaper.html` | The same wallpaper as a web page, for a Mac and other apps |
 
 <details>
 <summary>Without npx</summary>
@@ -55,7 +66,18 @@ node scan.js "path/to/your/projects" --name "Your name"
 | ![](docs/card.jpg) | **A card to share.** For your GitHub profile or social media. |
 | <img src="docs/phone.jpg" width="200"> | **Phone or desktop picture.** A normal image, so nothing extra is needed. |
 
-**Live wallpaper on Windows:** install the free [Lively Wallpaper](https://github.com/rocksdanister/lively), then drag `lively-wallpaper.zip` from your `my-galaxy` folder into its window. It runs at 30 frames per second and stops when Lively pauses it, for example during a full-screen game.
+### Live wallpaper on Windows
+
+1. Install the free app [Lively Wallpaper](https://github.com/rocksdanister/lively).
+2. Make your galaxy with the command above, then open your [`my-galaxy` folder](#where-your-files-are).
+3. Drag `lively-wallpaper.zip` into the Lively window. Do not unzip it.
+4. Click the galaxy in Lively to use it as your wallpaper.
+
+Want to try it first? [Download the demo wallpaper](https://github.com/Hudhaifa-1/code-galaxy/releases/latest/download/demo-wallpaper.zip) and start at step 3 with that file. The projects in it are invented.
+
+It runs at 30 frames per second and stops when Lively pauses it, for example during a full-screen game.
+
+### Other ways
 
 **Live wallpaper on a Mac:** [Plash](https://sindresorhus.com/plash) shows web pages as a wallpaper. Give it your `wallpaper.html`.
 

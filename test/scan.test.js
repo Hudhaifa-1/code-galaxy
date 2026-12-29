@@ -33,6 +33,7 @@ after(() => fs.rmSync(TMP, { recursive: true, force: true }));
 test('finds every project, and nothing in them changes', () => {
   assert.equal(first.run.status, 0, first.run.stderr); assert.equal(first.before, first.after);
   assert.deepEqual(data().projects.map((p) => p.name).sort(), ['alpha', 'beta', 'gamma', 'oldest', 'clients/acme', 'clients/zeta', 'shop', 'talk', "odd & 'names' ünï #1", 'flutter-app'].sort());
+  assert.match(first.run.stdout, process.platform === 'win32' ? /Live wallpaper: .*lively-wallpaper\.zip\n.*Lively Wallpaper/ : /Live wallpaper: .*wallpaper\.html/);
   assert.match(first.run.stdout, /No code in: only-notes/); assert.match(first.run.stdout, /Skipped 1 git worktree/);
 });
 test('counts your files, not libraries or build output', () => {
