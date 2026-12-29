@@ -110,7 +110,7 @@ A folder that only groups other projects is opened, so `clients/acme` and `clien
 
 ## Good to know
 
-- It was made and tested on Windows with Chrome. Mac and Linux should work, but nobody has confirmed it yet. If you try it, please [tell me how it went](https://github.com/Hudhaifa-1/code-galaxy/issues).
+- The scanner's tests pass on Windows, Mac and Linux. The galaxy itself has only been viewed on Windows so far. If you try it on a Mac or Linux, please [tell me how it went](https://github.com/Hudhaifa-1/code-galaxy/issues).
 - It needs a browser with WebGL 2, which every recent browser has.
 - Missing a language? Add one line to `LANG` in `scan.js` and a color to `HEX` in `src/app.js`. Pull requests are welcome.
 
